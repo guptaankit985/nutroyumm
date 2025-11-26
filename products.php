@@ -1,0 +1,113 @@
+<?php include('include/header.php'); ?>
+
+  <!-- BESTSELLERS -->
+<section class="container">
+  <h1 class="section-title">All Products</h1>
+  <div class="products-grid">
+    <div class="card">
+      <a href="ragi.php">
+      <img src="media/images/products/Ragi-Cream_Onion-Back_1000x.webp" data-hover="media/images/products/ragi-cream-and-onion-chips-nutroyumm_700x.webp" alt="">
+      <h3>Ragi Chips - Cream & Onion</h3>
+      <p class="price">₹350.00</p></a>
+      <a
+        href="https://wa.me/919872205549?text=Hi%20there!%20%0AI'm%20interested%20in%20placing%20an%20order%20for%20*Ragi%20Chips%20-%20Cream%20%26%20Onion*.%0ACould%20you%20please%20share%20the%20product%20details,%20pricing,%20and%20delivery%20options%3F"
+        target="_blank"
+        rel="noopener noreferrer">
+        <button class="btn-cart">ORDER NOW</button>
+      </a>
+    </div>
+    <div class="card">
+      <a href="oats.php">
+      <img src="media/images/products/Oats_Chips_-_Peri_Peri-Back_1000x.webp" data-hover="media/images/products/oats-peri-peri-chips-nutroyumm_1000x.webp" alt="">
+      <h3>Oats Chips - Peri Peri</h3>
+      <p class="price">₹350.00</p></a>
+      <a
+        href="https://wa.me/919872205549?text=Hi%20there!%20%0AI'm%20interested%20in%20placing%20an%20order%20for%20*Oats%20Chips%20-%20Peri%20%26%20Peri*.%0ACould%20you%20please%20share%20the%20product%20details,%20pricing,%20and%20delivery%20options%3F"
+        target="_blank"
+        rel="noopener noreferrer">
+        <button class="btn-cart">ORDER NOW</button>
+      </a>
+    </div>
+    <div class="card">
+      <a href="beetroot.php">
+      <img src="media/images/products/Beetroot_Chips_-_Masala-Back_1000x.webp" data-hover="media/images/products/beetroot-masala-chips-usps-nutroyumm_1000x.webp" alt="">
+      <h3>Beetroot Chips - Masala</h3>
+      <p class="price">₹350.00</p></a>
+      <a
+        href="https://wa.me/919872205549?text=Hi%20there!%20%0AI'm%20interested%20in%20placing%20an%20order%20for%20*Betroot%20Chips%20-%20Masala*.%0ACould%20you%20please%20share%20the%20product%20details,%20pricing,%20and%20delivery%20options%3F"
+        target="_blank"
+        rel="noopener noreferrer">
+        <button class="btn-cart">ORDER NOW</button>
+      </a>
+    </div>
+    <div class="card">
+      <a href="quinoa.php">
+      <img src="media/images/products/Quinoa-Jalapeno-Back_1000x.webp" data-hover="media/images/products/quinoa-jalapeno-nutroyumm_1000x.webp" alt="">
+      <h3>Quinoa Chips - Jalapeno</h3>
+      <p class="price">₹350.00</p></a>
+      <a
+        href="https://wa.me/919872205549?text=Hi%20there!%20%0AI'm%20interested%20in%20placing%20an%20order%20for%20*Quinoa%20Chips%20-%20Jalapeno*.%0ACould%20you%20please%20share%20the%20product%20details,%20pricing,%20and%20delivery%20options%3F"
+        target="_blank"
+        rel="noopener noreferrer">
+        <button class="btn-cart">ORDER NOW</button>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="corn.php">
+      <img src="media/images/products/Corn_Chips_-_Masala-Back_1000x.webp" data-hover="media/images/products/corn-masala-chips-nutroyumm_590x.webp" alt="">
+      <h3>Corn Chips - Masala</h3>
+      <p class="price">₹350.00</p></a>
+      <a
+        href="https://wa.me/919872205549?text=Hi%20there!%20%0AI'm%20interested%20in%20placing%20an%20order%20for%20*Corn%20Chips%20-%20Masala*.%0ACould%20you%20please%20share%20the%20product%20details,%20pricing,%20and%20delivery%20options%3F"
+        target="_blank"
+        rel="noopener noreferrer">
+        <button class="btn-cart">ORDER NOW</button>
+      </a>
+    </div>
+    <div class="card">
+      <a href="soya.php">
+      <img src="media/images/products/Soya_Chips_-_Pudina-Back_1000x.webp" data-hover="media/images/products/soya-pudina-chips-nutroyumm_1000x.webp" alt="">
+      <h3>Soya Chips - Pudina</h3>
+      <p class="price">₹350.00</p></a>
+      <a
+        href="https://wa.me/919872205549?text=Hi%20there!%20%0AI'm%20interested%20in%20placing%20an%20order%20for%20*Soya%20Chips%20-%20Pudina*.%0ACould%20you%20please%20share%20the%20product%20details,%20pricing,%20and%20delivery%20options%3F"
+        target="_blank"
+        rel="noopener noreferrer">
+        <button class="btn-cart">ORDER NOW</button>
+      </a>
+    </div>
+    <div class="card">
+      <a href="black-chana.php">
+      <img src="media/images/products/Balck_Chana_-_Masala-Back_1000x.webp" data-hover="media/images/products/Group181_1000x.webp" alt="">
+      <h3>Black Chana Chips - Masala</h3>
+      <p class="price">₹350.00</p></a>
+      <a
+        href="https://wa.me/919872205549?text=Hi%20there!%20%0AI'm%20interested%20in%20placing%20an%20order%20for%20*Black%20Chana%20Chips%20-%20Masala*.%0ACould%20you%20please%20share%20the%20product%20details,%20pricing,%20and%20delivery%20options%3F"
+        target="_blank"
+        rel="noopener noreferrer">
+        <button class="btn-cart">ORDER NOW</button>
+      </a>
+    </div>
+    <div class="card">
+      <a href="moong-dal.php">
+      <img src="media/images/products/Moong_Dal_Chips_-_Masala-Back_1000x.webp" data-hover="media/images/products/moong-dal-chips-usp-nutroyumm_1001x.webp" alt="">
+      <h3>Moong Dal Chips - Masala</h3>
+      <p class="price">₹350.00</p></a>
+      <a
+        href="https://wa.me/919872205549?text=Hi%20there!%20%0AI'm%20interested%20in%20placing%20an%20order%20for%20*Moong%20Dal%20Chips%20-%20Masala*.%0ACould%20you%20please%20share%20the%20product%20details,%20pricing,%20and%20delivery%20options%3F"
+        target="_blank"
+        rel="noopener noreferrer">
+        <button class="btn-cart">ORDER NOW</button>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<?php include('include/footer.php'); ?>
+
+<?php include('include/script.php'); ?>
+
+</body>
+</html>
